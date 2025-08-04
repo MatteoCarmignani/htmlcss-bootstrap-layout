@@ -3,11 +3,3 @@
     padding: 0;
     box-sizing: border-box;
 }
-
-/* DEBUG */
-
-[class^='col'] {
-    border: 1px dashed red;
-    background-color: orange;
-    border: 1px solid plum;
-}
